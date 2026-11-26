@@ -3,15 +3,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Gonzalo Daniel Vega — Software Developer" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Gonzalo Daniel Vega — Full-Stack Developer" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br><br>
 
-[![Email](https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=white)](mailto:dvega6442@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gonzalo-daniel-vega/)
-[![CV ES](https://img.shields.io/badge/CV_(PDF)-21262d?style=flat-square)](https://gonzalodanielvega.com/cv-es.pdf)
-[![UXnicorp](https://img.shields.io/badge/UXnicorp-21262d?style=flat-square&logo=vercel&logoColor=white)](https://uxnicorp.com.ar)
+<code><a href="https://www.gonzalodanielvega.com">Portfolio ↗</a></code> &nbsp;·&nbsp;
+<code><a href="https://gonzalodanielvega.com/cv-es.pdf">CV (PDF) ↗</a></code> &nbsp;·&nbsp;
+<code><a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn ↗</a></code> &nbsp;·&nbsp;
+<code><a href="mailto:dvega6442@gmail.com">Email ↗</a></code> &nbsp;·&nbsp;
+<code><a href="https://uxnicorp.com.ar">UXnicorp ↗</a></code>
+
+<br>
 
 <sub><a href="./README.md">Read in English</a> · Español</sub>
 
@@ -21,58 +24,93 @@
 
 > **No empiezo por el código. Empiezo por entender qué hay que resolver.**
 
-Soy **Software Developer** y co-founder en **[UXnicorp](https://uxnicorp.com.ar)**, un estudio de tres personas donde no hay departamentos ni intermediarios: hablás directo con quien diseña y con quien programa. Abierto a **roles Full-Stack / Frontend (Remoto)** y proyectos de producto puntuales.
+Soy **Full-Stack Developer** desde Catamarca, Argentina. Actualmente curso 3.° año de Ingeniería en Informática en la UNCA y soy co-founder en **[UXnicorp](https://uxnicorp.com.ar)**, un estudio de tres personas donde no hay departamentos ni intermediarios: hablás directo con quien diseña y con quien programa. Trabajamos con cercanía y buena onda.
 
-Aprendí React viendo a un amigo codear; el resto lo fui agarrando proyecto a proyecto, rompiendo cosas y entendiéndolas desde adentro. Hoy curso 3er año de Ingeniería en Informática en la UNCA.
+Aprendí React viendo a un amigo codear; el resto lo fui agarrando proyecto a proyecto, rompiendo cosas y entendiéndolas desde adentro. Entre trabajos para clientes y desarrollos propios llevo entregados **5 sistemas con clientes reales** y **15 proyectos documentados** en mi [portfolio](https://www.gonzalodanielvega.com).
 
-### Qué hago en el día a día
+---
 
-En un equipo chico no existe el "departamento de diseño" ni el "equipo de ventas". Toca hacerse cargo de que el producto cierre completo:
+### Qué hago y cómo trabajo
+
+En un estudio chico no existe el "departamento de diseño" ni un equipo aparte para hablar con el usuario. Eso define cómo encaro cada proyecto:
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Desarrollo Full-Stack</strong><br><br>
-      Frontends, backends cuando hace falta, autenticación, integraciones y bases de datos. Desde una landing rápida hasta un sistema de reservas con concurrencia atómica.<br><br>
-      <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Astro</kbd> <kbd>Tailwind</kbd>
+      <strong>01 // Desarrollo Full-Stack</strong><br><br>
+      Frontends, backends cuando el caso lo necesita, autenticación, bases de datos e integraciones. Desde sitios livianos hasta un sistema de reservas con concurrencia atómica.<br><br>
+      <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Astro</kbd> <kbd>Tailwind CSS</kbd>
     </td>
     <td width="50%" valign="top">
-      <strong>Diseño y maquetado</strong><br><br>
-      Antes de tirar una línea de código pienso cómo se va a ver y sentir lo que construimos. Defino paletas, tipografías y jerarquías. No soy diseñador de formación; aprendí con criterio porque me importaba que lo que entregamos se vea bien de verdad.
+      <strong>02 // Diseño y criterio visual</strong><br><br>
+      Antes de escribir una línea de código pienso cómo se va a ver y usar lo que estamos construyendo: paletas, tipografías, jerarquías. No soy diseñador de formación, pero aprendí con criterio porque me importaba que lo que entregamos funcione bien y se vea bien de verdad.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Trato directo y producto</strong><br><br>
-      Sin intermediarios en las llamadas. Escucho qué necesitan, pregunto lo que no cerró y explico decisiones técnicas en idioma humano. También busco negocios donde la tecnología les sume en serio, sin vender por vender.
+      <strong>03 // Trato directo con clientes y usuarios</strong><br><br>
+      Sin intermediarios en las llamadas. Escucho qué necesitan, pregunto lo que no me quedó claro y explico cada decisión en términos que cualquiera entienda. Casi siempre el problema real está en WhatsApp, en planillas o en el día a día del negocio, no en el framework.
     </td>
     <td width="50%" valign="top">
-      <strong>Coordinación</strong><br><br>
-      Ordeno tareas, defino prioridades y me aseguro de que todos sepamos qué sale y para cuándo. Cuando algo se traba, lo destrabo. No es un rol formal: es lo que pasa cuando te importa que salga bien.
+      <strong>04 // Organización y criterio</strong><br><br>
+      En un equipo de tres ordeno tareas, defino prioridades y cuando algo se traba lo destrabo. En mi bitácora también documento los límites de cada proyecto y qué haría distinto hoy, porque me importa que el software sirva en serio, no que parezca complejo.
     </td>
   </tr>
 </table>
 
-### Cómo pienso, en casos reales
+---
 
-| Proyecto | El escenario | El criterio | Stack |
-| :--- | :--- | :--- | :--- |
-| **ElectroPower** | Pidieron "una página web". Si hacía caso sin preguntar, salía un sitio genérico que nadie iba a usar. | **Entender antes de hacer.** Escuchando vi que todo su negocio pasaba por WhatsApp. La web no reemplazó el canal: lo alimentó. | <kbd>Web</kbd> <kbd>UX</kbd> |
-| **PATAgenda** | Sistema que modela conceptos legales del Ministerio de Educación para una clienta docente. | **Explicar simple.** Si ella no entendía qué estaba viendo, el proyecto fracasaba. Cada pantalla está pensada sin jerga técnica. | <kbd>Full-Stack</kbd> <kbd>Auth</kbd> <kbd>DB</kbd> |
-| **MyVisor** | Lector de Markdown. Era fácil sobrecomplicarlo con React, Next.js y una base de datos. | **Evitar complejidad innecesaria.** Vanilla JS, Vite y la File System Access API alcanzaron. El stack justo, nada más. | <kbd>Vanilla JS</kbd> <kbd>Vite</kbd> <kbd>Web APIs</kbd> |
+### Stack técnico
 
-*Lo que más me importa al terminar algo no es solo que el código esté bien: es que le sirva de verdad a quien lo va a usar y se sienta bien usándolo.*
+| Capa | Uso habitual / en producción | Capacitándome y profundizando |
+| :--- | :--- | :--- |
+| **Frontend y UI** | <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Astro</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>Figma</kbd> | Diseño de interfaces y sistemas de componentes |
+| **Backend y Datos** | <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>MongoDB</kbd> <kbd>JWT</kbd> | <kbd>Prisma</kbd> <kbd>Drizzle</kbd> Auth y modelado relacional |
+| **Testing e Infra** | <kbd>Playwright</kbd> <kbd>Vercel</kbd> | <kbd>Docker</kbd> <kbd>GitHub Actions</kbd> |
+| **Automatización** | <kbd>n8n</kbd> (automatización de procesos manuales) | Herramientas internas livianas |
 
-### Fuera de la pantalla
+---
 
-Me mueven cuatro cosas juntas: **aprender**, **laburar con gente curiosa**, **construir cosas que duren** y **sentir impacto real**.
+### Proyectos seleccionados
 
-En los ratos libres me meto con lo que todavía no conozco. Después de un curso de **n8n** me pasó lo de siempre: terminé queriendo automatizar procesos manuales para ver hasta dónde llega. Y sigo puliendo todos los días el **diseño de interfaces**, que siempre da para aprender más.
+Combinación de sistemas para clientes reales, herramientas internas y desarrollos propios. Podés desplegar abajo las decisiones detrás de cada uno:
+
+| Proyecto | Tipo | El caso y la decisión |
+| :--- | :--- | :--- |
+| **Zabira Studio** | Demo técnica | Plataforma para estudio de pilates pensada para reemplazar un SaaS genérico, con **motor de reservas atómico** y concurrencia optimizada. |
+| **PATAgenda** | Cliente real | Sistema de sumarios docentes para una clienta sin perfil técnico; modela normativa del Ministerio de Educación cuidando **privacidad de datos sensibles**. |
+| **ElectroPower** | Cliente real | Primera web de una empresa eléctrica industrial; escuchando el caso entendí que todo su negocio pasaba por WhatsApp, así que la web alimenta ese canal. |
+| **Content Studio** | Herramienta propia | Aplicación interna armada para que UXnicorp produzca contenido de redes a medida sin depender de herramientas pesadas. |
+| **MyVisor** | Herramienta propia | Lector de Markdown local hecho a propósito sin React ni base de datos: alcanzó con Vanilla JS, Vite y la **File System Access API**. |
+
+<details>
+<summary><strong>Notas de proyecto: decisiones y límites técnicos</strong></summary>
+
+<br>
+
+* **Zabira Studio:** Los sistemas genéricos para gimnasios imponen flujos rígidos y marca impersonal. Armé un flujo propio de reservas pensado para evitar condiciones de carrera y dobles turnos (`React` · `Vite` · `React Router`).
+* **PATAgenda:** La clienta es docente y gestiona sumarios bajo conceptos legales del Ministerio de Educación. Si ella no entendía lo que estaba viendo, el proyecto fracasaba; por eso cada pantalla y cada término está pensado sin jerga técnica y resguardando datos personales.
+* **ElectroPower:** Llegaron pidiendo "una página web". Si les hacía caso sin preguntar, entregaba un sitio genérico que nadie iba a usar. Escuchando vi que vendían por WhatsApp, así que la web se pensó para derivar y ordenar ese canal.
+* **MyVisor:** Podía haber usado React, Next.js y una base de datos. Con `Vanilla JS`, `Vite` y la `File System Access API` alcanzó y sobró. A veces la mejor solución es la más simple que resuelve bien.
+* **Otros clientes reales:** También construí sitios en producción para **Comercial Río Hondo** y **Jimena Vilte** — los **15 proyectos documentados** están en [gonzalodanielvega.com](https://www.gonzalodanielvega.com).
+
+</details>
+
+---
+
+### Notas y fuera de la pantalla
+
+Cada tanto escribo sobre lo que cambia cuando el código sale de la facultad y lo empieza a usar gente real:
+
+* **De TPs en consola a software real** — *[Cómo pasé de hacer TPs de la facultad a productos que facturan](https://www.gonzalodanielvega.com)*
+* **Sistemas reales en negocios locales** — *[Los 5 sistemas de gestión que más piden las pymes del norte argentino](https://www.uxnicorp.com.ar)* *(Blog de UXnicorp)*
+
+Me mueven cuatro cosas juntas: aprender, trabajar con gente curiosa, construir cosas que duren y sentir que lo que hago tiene impacto real. En los ratos libres me meto con lo que todavía no conozco —como automatizar procesos manuales con **n8n** o seguir puliendo **diseño de interfaces**— porque siempre busqué la manera más simple de resolver un problema, no la más impresionante.
 
 > *Siempre busqué la manera más simple de resolver un problema, no la más impresionante.*
 
 ---
 
 <p align="center">
-  <sub>¿Charlamos? → <a href="mailto:dvega6442@gmail.com">dvega6442@gmail.com</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="https://gonzalodanielvega.com/cv-es.pdf">CV (PDF)</a></sub>
+  <sub>¿Charlamos? → <a href="mailto:dvega6442@gmail.com">dvega6442@gmail.com</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="https://www.gonzalodanielvega.com">Portfolio</a></sub>
 </p>

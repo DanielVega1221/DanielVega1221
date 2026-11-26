@@ -3,15 +3,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Gonzalo Daniel Vega — Full-Stack Software Developer" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Gonzalo Daniel Vega — Full-Stack Developer" src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br><br>
 
-[![Email](https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=white)](mailto:dvega6442@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gonzalo-daniel-vega/)
-[![Resume EN](https://img.shields.io/badge/Resume_(PDF)-21262d?style=flat-square)](https://www.gonzalodanielvega.com/cv-en.pdf)
-[![UXnicorp](https://img.shields.io/badge/UXnicorp-21262d?style=flat-square&logo=vercel&logoColor=white)](https://uxnicorp.com.ar)
+<code><a href="https://www.gonzalodanielvega.com/en">Portfolio ↗</a></code> &nbsp;·&nbsp;
+<code><a href="https://www.gonzalodanielvega.com/cv-en.pdf">CV (PDF) ↗</a></code> &nbsp;·&nbsp;
+<code><a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn ↗</a></code> &nbsp;·&nbsp;
+<code><a href="mailto:dvega6442@gmail.com">Email ↗</a></code> &nbsp;·&nbsp;
+<code><a href="https://uxnicorp.com.ar">UXnicorp ↗</a></code>
+
+<br>
 
 <sub>English · <a href="./README.es.md">Leer en Español</a></sub>
 
@@ -19,58 +22,95 @@
 
 ---
 
-> **I don't start with the code. I start by figuring out what actually needs solving.**
+> **I don't start with the code. I start by figuring out what needs solving.**
 
-I'm a product-minded **Full-Stack Developer** and co-founder at **[UXnicorp](https://uxnicorp.com.ar)**, a three-person software studio where we ship production apps directly with clients—no middlemen, no handoff layers. Open to **Full-Stack / Frontend Engineering roles (Remote)** and select product builds.
+I'm a **Full-Stack Developer** from Catamarca, Argentina. I'm currently in my 3rd year of Computer Science (Ingeniería en Informática) at UNCA and co-founder at **[UXnicorp](https://uxnicorp.com.ar)**, a three-person studio with no departments and no middlemen: you talk straight to whoever designs and whoever codes.
 
-I learned React watching a friend code, and picked up everything else project by project—breaking things until I understood them from the inside. Currently in my 3rd year of Computer Science (Ingeniería en Informática) at UNCA.
+I learned React watching a friend code; everything else I picked up project by project, breaking things until I understood them from the inside. Between client work and my own builds, I've shipped **5 real client systems** and **15 documented projects** in my [portfolio](https://www.gonzalodanielvega.com/en).
 
-### What I bring to a team
+---
+
+### How I Work &amp; Think
+
+In a small team there's no design department or product layer between you and the user. That shaped how I build software:
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Full-Stack Engineering</strong><br><br>
-      End-to-end product development: accessible UIs, APIs, authentication, database modeling, and third-party integrations. Built everything from fast marketing sites to booking systems handling atomic concurrency.<br><br>
-      <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Astro</kbd> <kbd>Tailwind</kbd>
+      <strong>01 // Full-Stack Development</strong><br><br>
+      Frontends, backends when the project calls for it, auth, databases, and integrations. Anything from a lean company site to a booking system handling atomic concurrency.<br><br>
+      <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Astro</kbd> <kbd>Tailwind CSS</kbd>
     </td>
     <td width="50%" valign="top">
-      <strong>UI &amp; Product Thinking</strong><br><br>
-      Before writing code, I define visual hierarchy, typography, and flows. I'm not a formally trained designer—I learned with judgment because shipping things that feel intuitive and sharp matters.
+      <strong>02 // Design &amp; UI Judgment</strong><br><br>
+      Before writing code I think through how what we're building should look and feel—palettes, type, visual hierarchy. I'm not a trained designer; I learned because shipping things that make sense to use and look right mattered.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Direct Stakeholder Communication</strong><br><br>
-      Experienced running discovery calls with non-technical founders and operators, asking the right questions, and translating architectural trade-offs into clear business terms.
+      <strong>03 // Direct With Clients &amp; Users</strong><br><br>
+      No middlemen on calls. I listen to what people need, ask about what's unclear, and explain technical decisions in plain language. Most real bottlenecks live in WhatsApp, spreadsheets, or paperwork—not in the framework.
     </td>
     <td width="50%" valign="top">
-      <strong>Ownership &amp; Execution</strong><br><br>
-      In a three-person team, I scope priorities, unblock teammates, and keep delivery on track. No formal title—just making sure what gets shipped actually works in the real world.
+      <strong>04 // Ownership &amp; Clear Documentation</strong><br><br>
+      In a three-person team I organize priorities, unstick whatever is blocked, and stay responsible for what goes live. In my project logbook I also write down limits, trade-offs, and what I'd do differently today.
     </td>
   </tr>
 </table>
 
-### Selected Work &amp; Engineering Judgment
+---
 
-| Project | Context &amp; Constraint | Architecture / Product Call | Stack |
-| :--- | :--- | :--- | :--- |
-| **ElectroPower** | Client asked for a generic website, but their entire sales pipeline ran on WhatsApp. | **Understand before building:** Instead of forcing a new channel, engineered the site to qualify and feed their WhatsApp funnel. | <kbd>Web</kbd> <kbd>UX</kbd> |
-| **PATAgenda** | Scheduling/management tool modeling Ministry of Education legal rules for a non-technical teacher. | **Clarity over cleverness:** Translated complex domain regulations into jargon-free workflows any user can navigate without training. | <kbd>Full-Stack</kbd> <kbd>Auth</kbd> <kbd>DB</kbd> |
-| **MyVisor** | Local Markdown reader—easy trap to overengineer with React, Next.js, and a backend. | **Zero bloat:** Built with Vanilla JS, Vite, and the native File System Access API. Right tool for the constraint. | <kbd>Vanilla JS</kbd> <kbd>Vite</kbd> <kbd>Web APIs</kbd> |
+### Technical Stack
 
-*When something ships, what matters most isn't just clean code—it's that it genuinely serves the person using it.*
+| Layer | Daily &amp; Production Use | Currently Deepening |
+| :--- | :--- | :--- |
+| **Frontend &amp; UI** | <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Astro</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>Figma</kbd> | Interface design &amp; component architecture |
+| **Backend &amp; Data** | <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>MongoDB</kbd> <kbd>JWT</kbd> | <kbd>Prisma</kbd> <kbd>Drizzle</kbd> Auth &amp; relational modeling |
+| **Testing &amp; Infra** | <kbd>Playwright</kbd> <kbd>Vercel</kbd> | <kbd>Docker</kbd> <kbd>GitHub Actions</kbd> |
+| **Automation** | <kbd>n8n</kbd> (manual process automation) | Internal tooling |
 
-### Off the screen
+---
 
-Four things keep me engaged: **learning fast**, **working with curious people**, **building software that lasts**, and **seeing real-world impact**.
+### Selected Projects
 
-Lately outside client work, I've been automating manual workflows with **n8n** to test how far low-friction automation goes, and sharpening my **interface design** craft every day.
+A mix of real client systems, internal tools, and technical builds. You can expand the notes below to see the reasoning behind each one:
 
-> *I've always looked for the simplest way to solve a problem, not the most impressive one.*
+| Project | Type | Problem &amp; Decision |
+| :--- | :--- | :--- |
+| **Zabira Studio** | Technical Demo | Custom pilates studio platform built to replace a generic third-party SaaS, featuring an **atomic booking engine** with optimized concurrency. |
+| **PATAgenda** | Real Client | Teacher summary system built for a non-technical client, modeling Ministry of Education legal rules with focus on **sensitive-data privacy** and plain UI. |
+| **ElectroPower** | Real Client | First website for an industrial electrical company—listening to how they worked showed their whole business ran on WhatsApp, so the site feeds that channel. |
+| **Content Studio** | Own Tool | Internal template tool built for UXnicorp so we could produce social content cleanly without relying on heavy external software. |
+| **MyVisor** | Own Tool | Local Markdown reader built deliberately without React or a database—just Vanilla JS, Vite, and the browser's **File System Access API**. |
+
+<details>
+<summary><strong>Project notes: technical decisions and trade-offs</strong></summary>
+
+<br>
+
+* **Zabira Studio:** Off-the-shelf gym tools force rigid flows and generic branding. I built a custom reservation flow designed to avoid double-booking race conditions (`React` · `Vite` · `React Router`).
+* **PATAgenda:** The client is a teacher managing administrative summaries under Ministry of Education regulations. If she couldn't understand every screen on her own, the project failed—so every label and flow was written without technical jargon while keeping personal records protected.
+* **ElectroPower:** They came asking for "a website." Had I taken that literally, I would've shipped a generic site nobody used. Understanding how they operated led to a site built to qualify and route inquiries straight into WhatsApp.
+* **MyVisor:** It was tempting to use Next.js, auth, and a DB. Using `Vanilla JS`, `Vite`, and the `File System Access API` solved it cleanly with zero unnecessary stack.
+* **Other client builds:** Also built production sites for local businesses like **Comercial Río Hondo** and **Jimena Vilte** — all **15 documented projects** are on [gonzalodanielvega.com/en](https://www.gonzalodanielvega.com/en).
+
+</details>
+
+---
+
+### Writing &amp; Outside the Screen
+
+I write about what changes when code leaves university assignments and meets real users:
+
+* **From university TPs to real products** — *[Cómo pasé de hacer TPs de la facultad a productos que facturan](https://www.gonzalodanielvega.com)* *(ES)*
+* **Real software needs in local businesses** — *[The 5 management systems most requested by SMEs in northern Argentina](https://www.uxnicorp.com.ar)* *(UXnicorp Blog)*
+
+Four things drive me together: learning, working with curious people, building things that last, and feeling that what I make actually helps someone. In my free time I dig into whatever I don't know yet—lately automating manual processes with **n8n** and sharpening my **interface design** day by day.
+
+> *I've always been after the simplest way to solve a problem, not the most impressive one.*
 
 ---
 
 <p align="center">
-  <sub>Hiring or building something interesting? → <a href="mailto:dvega6442@gmail.com">dvega6442@gmail.com</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="https://www.gonzalodanielvega.com/cv-en.pdf">CV (PDF)</a></sub>
+  <sub>Want to talk or build something together? → <a href="mailto:dvega6442@gmail.com">dvega6442@gmail.com</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="https://www.gonzalodanielvega.com/en">Portfolio</a></sub>
 </p>
