@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="100%" role="img" aria-label="Gonzalo Daniel Vega - Full-Stack Software Developer">
+  <defs>
+    <pattern id="dotGridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d0d7de" opacity="0.7" />
+    </pattern>
+    <radialGradient id="glowLight" cx="72%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.08" />
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" />
+      <stop offset="55%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#1a7f37" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base & Grid -->
+  <rect x="0.5" y="0.5" width="859" height="229" rx="14" fill="#f6f8fa" stroke="#d0d7de" />
+  <rect x="1" y="1" width="858" height="228" rx="13.5" fill="url(#dotGridLight)" />
+  <rect x="1" y="1" width="858" height="228" rx="13.5" fill="url(#glowLight)" />
+
+  <!-- Left: Identity & Recruiter Hook -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="40" y="34" width="266" height="24" rx="12" fill="#ffffff" stroke="#d0d7de" />
+    <circle cx="56" cy="46" r="3.5" fill="#1a7f37" />
+    <circle cx="56" cy="46" r="3.5" fill="none" stroke="#1a7f37" stroke-width="1.2">
+      <animate attributeName="r" values="3.5;9" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;0" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="68" y="49.5" font-size="10" font-weight="600" letter-spacing="0.8" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">OPEN TO PRODUCT &amp; FULL-STACK ROLES</text>
+
+    <text x="40" y="102" font-size="33" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Gonzalo Daniel Vega</text>
+    <text x="40" y="132" font-size="15" font-weight="600" fill="#0969da">React  ·  Next.js  ·  TypeScript  ·  Node.js</text>
+    <text x="40" y="162" font-size="12.5" fill="#656d76">Co-founder @ UXnicorp  ·  CS @ UNCA  ·  Catamarca, AR (Remote)</text>
+
+    <rect x="40" y="186" width="64" height="2.5" rx="1.25" fill="url(#accentLineLight)" />
+    <text x="114" y="191" font-size="10" letter-spacing="1.2" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">BUILD SIMPLE. SHIP REAL.</text>
+  </g>
+
+  <!-- Right: Animated Engineering Flow -->
+  <g>
+    <path d="M 641 59 C 698 59, 739 64, 739 92" fill="none" stroke="#d0d7de" stroke-width="1.5" />
+    <path d="M 641 59 C 698 59, 739 64, 739 92" fill="none" stroke="#0969da" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.65">
+      <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.6s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 739 138 C 739 166, 698 171, 641 171" fill="none" stroke="#d0d7de" stroke-width="1.5" />
+    <path d="M 739 138 C 739 166, 698 171, 641 171" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.65">
+      <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.6s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 568 148 L 568 82" fill="none" stroke="#d0d7de" stroke-width="1.2" stroke-dasharray="3 4" />
+
+    <circle r="3" fill="#0969da">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 641 59 C 698 59, 739 64, 739 92" />
+    </circle>
+    <circle r="3" fill="#1a7f37">
+      <animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M 739 138 C 739 166, 698 171, 641 171" />
+    </circle>
+    <circle r="2.2" fill="#6366f1" opacity="0.75">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 568 148 L 568 82" />
+    </circle>
+
+    <rect x="495" y="36" width="146" height="46" rx="8" fill="#ffffff" stroke="#d0d7de" />
+    <circle cx="511" cy="59" r="3.5" fill="#0969da">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="523" y="54" font-size="9.5" letter-spacing="0.6" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">01 · UNDERSTAND</text>
+    <text x="523" y="70" font-size="11.5" font-weight="600" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Problem &amp; Users</text>
+
+    <rect x="662" y="92" width="154" height="46" rx="8" fill="#ffffff" stroke="#d0d7de" />
+    <circle cx="678" cy="115" r="3.5" fill="#6366f1">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="0.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="690" y="110" font-size="9.5" letter-spacing="0.6" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">02 · ARCHITECT</text>
+    <text x="690" y="126" font-size="11.5" font-weight="600" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Right-sized Stack</text>
+
+    <rect x="495" y="148" width="146" height="46" rx="8" fill="#ffffff" stroke="#d0d7de" />
+    <circle cx="511" cy="171" r="3.5" fill="#1a7f37">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="523" y="166" font-size="9.5" letter-spacing="0.6" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">03 · SHIP</text>
+    <text x="523" y="182" font-size="11.5" font-weight="600" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Real Impact</text>
+  </g>
+</svg>

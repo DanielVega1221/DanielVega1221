@@ -1,180 +1,76 @@
-<p align="center">
-  <sub><a href="#espanol">Español</a> · <a href="#english">English</a></sub>
-</p>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Gonzalo Daniel Vega — Full-Stack Software Developer" src="./assets/banner-dark.svg" width="100%" />
+</picture>
+
+<br><br>
+
+[![Email](https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=white)](mailto:dvega6442@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gonzalo-daniel-vega/)
+[![Resume EN](https://img.shields.io/badge/Resume_(PDF)-21262d?style=flat-square)](https://www.gonzalodanielvega.com/cv-en.pdf)
+[![UXnicorp](https://img.shields.io/badge/UXnicorp-21262d?style=flat-square&logo=vercel&logoColor=white)](https://uxnicorp.com.ar)
+
+<sub>English · <a href="./README.es.md">Leer en Español</a></sub>
+
+</div>
 
 ---
 
-<h1 align="center">Gonzalo Daniel Vega</h1>
+> **I don't start with the code. I start by figuring out what actually needs solving.**
 
-<p align="center">
-  <strong>Software Developer</strong> · React · Next.js · TypeScript · Node.js<br>
-  <sub>Catamarca, Argentina · Remoto · Co-founder en <a href="https://uxnicorp.com.ar">UXnicorp</a></sub>
-</p>
+I'm a product-minded **Full-Stack Developer** and co-founder at **[UXnicorp](https://uxnicorp.com.ar)**, a three-person software studio where we ship production apps directly with clients—no middlemen, no handoff layers. Open to **Full-Stack / Frontend Engineering roles (Remote)** and select product builds.
 
----
+I learned React watching a friend code, and picked up everything else project by project—breaking things until I understood them from the inside. Currently in my 3rd year of Computer Science (Ingeniería en Informática) at UNCA.
 
-<a name="espanol"></a>
+### What I bring to a team
 
-No empiezo por el código. Empiezo por entender qué hay que resolver.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Full-Stack Engineering</strong><br><br>
+      End-to-end product development: accessible UIs, APIs, authentication, database modeling, and third-party integrations. Built everything from fast marketing sites to booking systems handling atomic concurrency.<br><br>
+      <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>Astro</kbd> <kbd>Tailwind</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <strong>UI &amp; Product Thinking</strong><br><br>
+      Before writing code, I define visual hierarchy, typography, and flows. I'm not a formally trained designer—I learned with judgment because shipping things that feel intuitive and sharp matters.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Direct Stakeholder Communication</strong><br><br>
+      Experienced running discovery calls with non-technical founders and operators, asking the right questions, and translating architectural trade-offs into clear business terms.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Ownership &amp; Execution</strong><br><br>
+      In a three-person team, I scope priorities, unblock teammates, and keep delivery on track. No formal title—just making sure what gets shipped actually works in the real world.
+    </td>
+  </tr>
+</table>
 
-Soy parte de [UXnicorp](https://uxnicorp.com.ar), un estudio de tres personas donde no
-hay departamentos ni intermediarios: hablás directo con quien diseña y con quien
-programa. Trabajamos con cercanía y buena onda.
+### Selected Work &amp; Engineering Judgment
 
-Hoy curso 3er año de Ingeniería en Informática en la UNCA. Antes de UXnicorp fueron
-proyectos chicos, algunos para la facultad y otros porque los necesitaba. Aprendí React
-viendo a un amigo codear; el resto lo fui agarrando con cada proyecto, rompiéndolos y
-entendiéndolos desde adentro.
+| Project | Context &amp; Constraint | Architecture / Product Call | Stack |
+| :--- | :--- | :--- | :--- |
+| **ElectroPower** | Client asked for a generic website, but their entire sales pipeline ran on WhatsApp. | **Understand before building:** Instead of forcing a new channel, engineered the site to qualify and feed their WhatsApp funnel. | <kbd>Web</kbd> <kbd>UX</kbd> |
+| **PATAgenda** | Scheduling/management tool modeling Ministry of Education legal rules for a non-technical teacher. | **Clarity over cleverness:** Translated complex domain regulations into jargon-free workflows any user can navigate without training. | <kbd>Full-Stack</kbd> <kbd>Auth</kbd> <kbd>DB</kbd> |
+| **MyVisor** | Local Markdown reader—easy trap to overengineer with React, Next.js, and a backend. | **Zero bloat:** Built with Vanilla JS, Vite, and the native File System Access API. Right tool for the constraint. | <kbd>Vanilla JS</kbd> <kbd>Vite</kbd> <kbd>Web APIs</kbd> |
 
-## Qué hago
+*When something ships, what matters most isn't just clean code—it's that it genuinely serves the person using it.*
 
-En una agencia chica no hay "departamento de diseño" ni "equipo de ventas". Eso es lo que
-hago.
+### Off the screen
 
-**Diseño y maqueto.** Antes de escribir una línea de código pienso cómo va a verse y sentirse
-lo que estamos construyendo. Defino paletas, tipografías, jerarquías. No soy diseñador de
-formación, pero aprendí a diseñar con criterio porque alguien tenía que hacerlo y porque
-me importaba que lo que entregáramos se viera bien de verdad.
+Four things keep me engaged: **learning fast**, **working with curious people**, **building software that lasts**, and **seeing real-world impact**.
 
-**Programo.** React, Next.js, TypeScript, Node, Astro, Tailwind. Lo que el proyecto
-necesite. Frontends, backends cuando hace falta, integraciones, autenticación, bases de
-datos. Desde una landing simple hasta un sistema de reservas con concurrencia atómica.
+Lately outside client work, I've been automating manual workflows with **n8n** to test how far low-friction automation goes, and sharpening my **interface design** craft every day.
 
-**Hablo con los clientes.** Sin intermediarios. El que diseña y el que programa está en la
-llamada. Escucho lo que necesitan, pregunto lo que no me quedó claro y explico por qué
-tomamos cada decisión en términos que cualquiera pueda entender. También busco leads:
-identifico negocios que podrían beneficiarse, los contacto y les explico qué les conviene,
-no a vender por vender.
-
-**Gestiono el equipo.** Coordino tareas, defino prioridades, me aseguro de que todos
-sepamos qué hay que hacer y para cuándo. Cuando algo se traba, lo destrabo. No es un rol
-formal de liderazgo: es lo que pasa cuando te importa que las cosas salgan bien.
-
-## Cómo pienso
-
-**Entender antes de hacer.** ElectroPower llegó pidiendo "una página web". Si les hacía
-caso sin preguntar, entregaba un sitio genérico que nadie iba a usar. Escuchando
-entendí que todo su negocio pasaba por WhatsApp. La web no reemplazó el canal: lo alimentó.
-
-**Explicar simple.** La clienta de PATAgenda es docente, no programadora. El sistema modela
-conceptos legales del Ministerio de Educación. Si ella no entendía lo que estaba viendo, el
-proyecto fracasaba. Por eso cada pantalla y cada término está pensado para alguien sin
-formación técnica.
-
-**Evitar la complejidad innecesaria.** MyVisor es un lector de Markdown. Podía haber usado
-React, Next.js y una base de datos. Con Vanilla JS, Vite y la File System Access API
-alcanzó. No todo necesita un stack gigante. A veces la mejor solución es la más simple que
-resuelve bien el problema.
-
-**Que lo que construyo le sirva a alguien.** Lo que más me importa al terminar algo no es
-solo que el código esté bien. Es que le sirva a la persona que lo va a usar y se sienta
-bien usándolo.
-
-## Fuera de la pantalla
-
-Me mueven las cuatro cosas juntas: aprender, trabajar con gente curiosa, construir cosas
-que duren y sentir que lo que hago tiene impacto real. Cuando se dan las cuatro, es cuando
-más disfruto.
-
-En los ratos libres me meto con lo que no conozco todavía. Después de un curso de
-automatización con n8n me pasó lo de siempre: terminé queriendo automatizar procesos
-manuales para ver hasta dónde llega. Y me pasa con el diseño de interfaces, que sigue siendo
-algo en lo que estoy aprendiendo todos los días.
-
-**Siempre estuve buscando la manera más simple de resolver un problema, no la más
-impresionante.** Entender el caso que está adelante y qué necesita es la mitad de mi trabajo.
-
-## Contacto
-
-<p align="center">
-  <a href="mailto:dvega6442@gmail.com">Escribime</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="http://gonzalodanielvega.com/cv-es.pdf">CV (PDF)</a>
-</p>
-
-<br>
+> *I've always looked for the simplest way to solve a problem, not the most impressive one.*
 
 ---
 
-<h1 align="center">Gonzalo Daniel Vega</h1>
-
 <p align="center">
-  <strong>Software Developer</strong> · React · Next.js · TypeScript · Node.js<br>
-  <sub>Catamarca, Argentina · Remote · Co-founder at <a href="https://uxnicorp.com.ar">UXnicorp</a></sub>
-</p>
-
----
-
-<a name="english"></a>
-
-I don't start with the code. I start by figuring out what needs solving.
-
-I'm part of [UXnicorp](https://uxnicorp.com.ar), a three-person studio with no departments
-and no middlemen: you talk straight to whoever designs and whoever codes. We work close and
-we keep it friendly.
-
-I'm in my third year of Computer Science at UNCA. Before UXnicorp it was small projects,
-some for university and some because I needed them. I learned React by watching a friend
-code; everything else I picked up project by project, breaking things and understanding
-them from the inside.
-
-## What I do
-
-In a small agency there's no "design department" or "sales team". That's the job.
-
-**I design and mock up.** Before writing a single line of code I think about how whatever
-we're building will look and feel. I define palettes, type, visual hierarchy. I'm not a
-trained designer, but I learned to design with judgment because someone had to, and because
-I cared about what we shipped actually looking right.
-
-**I code.** React, Next.js, TypeScript, Node, Astro, Tailwind. Whatever the project needs.
-Frontends, backends when it calls for it, integrations, auth, databases. From a simple
-landing page to a booking system with atomic concurrency.
-
-**I talk to clients.** No middlemen. The person who designs and the person who codes are
-both on the call. I listen to what they need, ask about what I didn't catch, and explain why
-we made each decision in terms anyone can understand. I also find leads: I spot businesses
-that could benefit, reach out, and tell them what would actually work for them, not to sell
-for the sake of selling.
-
-**I manage the team.** I coordinate tasks, set priorities, make sure everyone knows what
-needs doing and by when. When something's stuck, I unstick it. It's not a formal leadership
-role: it's what happens when you care about things going well.
-
-## How I think
-
-**Understand before building.** ElectroPower came in asking for "a website". Had I taken
-that at face value, I'd have shipped something generic nobody would use. Listening, I found
-that their entire business ran through WhatsApp. The website didn't replace the channel:
-it fed it.
-
-**Explain it simply.** PATAgenda's client is a teacher, not a programmer. The system models
-legal concepts from the Ministry of Education. If she didn't understand what she was looking
-at, the project failed. That's why every screen and every term is designed for someone
-without technical training.
-
-**Avoid unnecessary complexity.** MyVisor is a Markdown reader. It could have been React,
-Next.js and a database. Vanilla JS, Vite and the File System Access API were enough. Not
-everything needs a massive stack. Sometimes the best solution is the simplest one that
-solves the problem well.
-
-**That what I build serves someone.** What matters most to me when something is done isn't
-just that the code is good. It's that it serves the person who'll use it and feels good
-using it.
-
-## Off the screen
-
-I'm driven by all four of these at once: learning, working with curious people, building
-things that last, and feeling that what I do has real impact. When they line up, that's when
-I enjoy it most.
-
-In my free time I get into whatever I don't know yet. After an automation course with n8n,
-what always happened happened: I ended up wanting to automate manual processes just to see
-how far it goes. Same with interface design, which is still something I'm learning every day.
-
-**I've always been after the simplest way to solve a problem, not the most impressive one.**
-Understanding the case in front of you and what it needs is half the job.
-
-## Get in touch
-
-<p align="center">
-  <a href="mailto:dvega6442@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="https://www.gonzalodanielvega.com/cv-en.pdf">CV (PDF)</a>
+  <sub>Hiring or building something interesting? → <a href="mailto:dvega6442@gmail.com">dvega6442@gmail.com</a> · <a href="https://www.linkedin.com/in/gonzalo-daniel-vega/">LinkedIn</a> · <a href="https://www.gonzalodanielvega.com/cv-en.pdf">CV (PDF)</a></sub>
 </p>
